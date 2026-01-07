@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formulario de contacto</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body class="home-background">
+
+  <header>
+    <nav>
+      <ul>
+        <li><a href="formulario.html" class="active">Formulario</a></li>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="blog.html">Blog</a></li>
+      </ul>
+      <img src="assets/img/bandera.png" alt="Bandera Argentina" class="header-flag">
+    </nav>
+  </header>
+
+  <section>
+    <h1 class="sub">CONOCÉ MÁS</h1>
+    
+
+    <section class="mi-form">
+      <form id="formulario" action="#" method="post">
+        <h2>Datos personales</h2>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="nombre">Nombre</label>
+            <input type="text" id="nombre" name="nombre" placeholder="Ej. Nicolás" required>
+          </div>
+          <div class="form-group">
+            <label for="apellido">Apellido</label>
+            <input type="text" id="apellido" name="apellido" placeholder="Ej. Pérez" required>
+          </div>
+          <div class="form-group">
+            <label for="dni">DNI/CDU</label>
+            <input type="number" id="dni" name="dni" placeholder="Ej. 12345678" required>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="detalle">Detalle</label>
+          <textarea id="detalle" name="detalle" placeholder="Escribí tu mensaje..."></textarea>
+        </div>
+
+        <div class="radio-buttons">
+          <label><input type="radio" name="genero" value="hombre"> Hombre</label>
+          <label><input type="radio" name="genero" value="mujer"> Mujer</label>
+          <label><input type="radio" name="genero" value="otro"> Otro</label>
+        </div>
+
+        <div class="form-group" style="text-align: center;">
+          <button type="submit" class="btn btn-success">Enviar</button>
+        </div>
+      </form>
+    </section>
+  </section>
+
+  <script>
+    document.getElementById("formulario").addEventListener("submit", function(e) {
+      e.preventDefault(); // Evita el envío real
+      location.reload();  // Recarga la página
+    });
+  </script>
+
+  <footer>
+    <p>&copy; 2024 Turismo Futbolero. Todos los derechos reservados.</p>
+    <p>Un proyecto dedicado a la pasión del fútbol argentino.</p>
+  </footer>
+
+</body>
+</html>
